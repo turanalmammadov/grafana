@@ -10,6 +10,7 @@ import (
 )
 
 const alertBroadcastKey = "alerts:broadcast"
+const defaultAlertBroadcastQueueSize = 200
 
 type AlertBroadcastPayload struct {
 	OrgID  int64                    `json:"orgId"`
